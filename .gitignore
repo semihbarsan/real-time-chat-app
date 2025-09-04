@@ -1,0 +1,11 @@
+# Visual Studio cache
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+
+# Windows
+Thumbs.db
+*.log
